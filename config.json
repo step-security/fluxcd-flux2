@@ -5,8 +5,8 @@
   "action_type": "composite",
   "upstream": {
     "repository": "fluxcd/flux2",
-    "synced_tag": "v2.10.1",
-    "synced_commit": "bbaaff69c53a0c3422eef80a7612e8e9486ba3df",
+    "synced_tag": "v2.10.2",
+    "synced_commit": "efb8df68d7ecc2ad693d86f8472d27f6b65236ac",
     "archived": false
   }
 }
